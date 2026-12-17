@@ -1,0 +1,246 @@
+/* =========================================================
+   Café Andino · Hoja de estilos propia
+   ========================================================= */
+
+/* 1. Identidad: paleta y tipografía ----------------------- */
+:root {
+  --cafe-oscuro: #3b2317;
+  --cafe: #4a2c1d;
+  --cafe-medio: #6f4430;
+  --crema: #f5ecdc;
+  --crema-claro: #fbf7ef;
+  --dorado: #c9973f;
+  --dorado-oscuro: #8a6420; 
+  --texto: #2b1a10;
+  --fuente-titulos: "Playfair Display", Georgia, serif;
+  --fuente-texto: "Lato", "Segoe UI", Arial, sans-serif;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--fuente-texto);
+  color: var(--texto);
+  background-color: var(--crema-claro);
+  overflow-x: hidden; 
+}
+
+h1, h2, h3, h4, h5, .titulo-seccion, .navbar-brand {
+  font-family: var(--fuente-titulos);
+  color: var(--cafe);
+}
+
+.texto-dorado { color: var(--dorado-oscuro); }
+.bg-cafe { background-color: var(--cafe) !important; color: var(--crema); }
+.bg-crema { background-color: var(--crema) !important; }
+
+
+.antetitulo {
+  display: inline-block;
+  font-size: .8rem;
+  font-weight: 700;
+  letter-spacing: .15em;
+  text-transform: uppercase;
+  color: var(--dorado-oscuro);
+  margin-bottom: .5rem;
+}
+.bg-cafe .antetitulo, .portada .antetitulo { color: var(--dorado); }
+
+.titulo-seccion { font-size: clamp(1.7rem, 3vw + .5rem, 2.6rem); font-weight: 700; }
+.titulo-seccion::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 3px;
+  margin-top: .75rem;
+  background: var(--dorado);
+}
+.text-center .titulo-seccion::after { margin-left: auto; margin-right: auto; }
+
+/* 2. Navegación ------------------------------------------- */
+.navbar-andino { background-color: var(--cafe); }
+.navbar-andino .navbar-brand { color: var(--crema); font-size: 1.5rem; font-weight: 700; }
+.navbar-andino .navbar-brand span { color: var(--dorado); }
+.navbar-andino .nav-link { color: var(--crema); font-weight: 600; padding: .5rem 1rem !important; }
+.navbar-andino .nav-link:hover { color: var(--dorado); }
+
+.navbar-andino .nav-link.active {
+  color: var(--dorado) !important;
+  box-shadow: inset 0 -3px 0 var(--dorado);
+}
+.navbar-andino .navbar-toggler { border-color: var(--dorado); }
+.navbar-andino .navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='%23f5ecdc' stroke-linecap='round' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+@media (max-width: 991.98px) {
+  .navbar-andino .nav-link.active { box-shadow: inset 3px 0 0 var(--dorado); }
+}
+
+/* 3. Botones y sus estados -------------------------------- */
+.btn-andino, .btn-andino-borde {
+  font-weight: 700;
+  border-radius: 50rem;
+  padding: .65rem 1.6rem;
+  transition: background-color .2s, color .2s, transform .2s, box-shadow .2s;
+}
+.btn-andino {
+  background-color: var(--dorado);
+  border: 2px solid var(--dorado);
+  color: var(--cafe-oscuro);
+}
+.btn-andino:hover {
+  background-color: var(--cafe-medio);
+  border-color: var(--cafe-medio);
+  color: var(--crema);
+  transform: translateY(-2px);
+}
+.btn-andino:active { transform: translateY(0); background-color: var(--cafe-oscuro); color: var(--crema); }
+.btn-andino-borde {
+  background-color: transparent;
+  border: 2px solid var(--crema);
+  color: var(--crema);
+}
+.btn-andino-borde:hover { background-color: var(--crema); color: var(--cafe); }
+.btn-andino-borde.oscuro { border-color: var(--cafe); color: var(--cafe); }
+.btn-andino-borde.oscuro:hover { background-color: var(--cafe); color: var(--crema); }
+
+
+a:focus-visible, button:focus-visible, .btn:focus-visible, .nav-link:focus-visible {
+  outline: 3px solid var(--dorado) !important;
+  outline-offset: 3px;
+  box-shadow: 0 0 0 6px rgba(74, 44, 29, .35) !important;
+}
+.btn:focus { box-shadow: none; }
+
+/* 4. Carrusel e indicadores ------------------------------- */
+.carrusel-andino .carousel-item img { height: 75vh; min-height: 380px; max-height: 640px; object-fit: cover; width: 100%; }
+.carrusel-andino .carousel-caption {
+  background: rgba(43, 26, 16, .88);
+  border-radius: .75rem;
+  padding: 1.5rem;
+  bottom: 12%;
+  left: 10%; right: 10%;
+}
+.carrusel-andino .carousel-caption h1, .carrusel-andino .carousel-caption h2 { color: var(--crema); font-size: clamp(1.5rem, 3vw + .5rem, 2.8rem); }
+.carrusel-andino .carousel-indicators [data-bs-target] { background-color: var(--dorado); width: 34px; height: 4px; }
+
+.franja-indicadores { background-color: var(--cafe-medio); color: var(--crema); }
+.franja-indicadores .cifra { font-family: var(--fuente-titulos); font-size: 2.4rem; font-weight: 700; color: var(--dorado); line-height: 1; }
+
+/* 5. Tarjetas --------------------------------------------- */
+.tarjeta-andino {
+  border: 0;
+  border-radius: 1rem;
+  overflow: hidden;
+  background-color: #fff;
+  box-shadow: 0 6px 18px rgba(74, 44, 29, .1);
+  transition: transform .25s, box-shadow .25s;
+}
+.tarjeta-andino:hover { transform: translateY(-6px); box-shadow: 0 14px 28px rgba(74, 44, 29, .18); }
+.tarjeta-andino .card-title { font-family: var(--fuente-titulos); color: var(--cafe); }
+.tarjeta-andino .card-img-top { aspect-ratio: 4 / 3; object-fit: cover; background: var(--crema); }
+
+.icono-circulo {
+  width: 64px; height: 64px;
+  border-radius: 50%;
+  background-color: var(--crema);
+  color: var(--cafe-medio);
+  font-size: 1.75rem;
+  display: inline-flex; align-items: center; justify-content: center;
+  border: 2px solid var(--dorado);
+}
+
+.presentacion {
+  display: inline-block;
+  background-color: var(--crema);
+  color: var(--cafe-medio);
+  border: 1px solid var(--dorado);
+  border-radius: 50rem;
+  font-size: .8rem; font-weight: 700;
+  padding: .2rem .8rem;
+}
+
+
+.etapa .numero {
+  font-family: var(--fuente-titulos);
+  font-size: 2.6rem; font-weight: 700;
+  color: var(--dorado);
+  line-height: 1;
+}
+
+/* Testimonios */
+.testimonio { background-color: rgba(245, 236, 220, .08); border: 1px solid rgba(201, 151, 63, .5); border-radius: 1rem; }
+.testimonio blockquote { font-style: italic; color: var(--crema); }
+.testimonio figcaption { color: var(--dorado); font-weight: 700; }
+
+/* 6. Portadas con imagen de fondo ------------------------- */
+.portada {
+  position: relative;
+  min-height: clamp(360px, 52vh, 560px);
+  background-size: cover;
+  background-position: center;
+  color: var(--crema);
+}
+
+.portada::before { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(43,26,16,.88), rgba(43,26,16,.55)); }
+.portada > .container { position: relative; z-index: 1; }
+.portada h1 { color: var(--crema); font-size: clamp(2rem, 4vw + 1rem, 3.6rem); }
+.portada-procesos { background-image: url("../img/portada-procesos.svg"); }
+.portada-productos { background-image: url("../img/portada-productos.svg"); }
+@media (max-width: 767.98px) { .portada-productos { background-position: 15% center; } }
+
+/* 7. Llamados a la acción y certificaciones --------------- */
+.llamado { background: linear-gradient(135deg, var(--cafe) 0%, var(--cafe-medio) 100%); color: var(--crema); }
+.llamado h2 { color: var(--crema); }
+.sello {
+  border: 2px dashed var(--dorado);
+  border-radius: 1rem;
+  background-color: #fff;
+}
+.sello i { font-size: 2.2rem; color: var(--dorado-oscuro); }
+
+/* 8. Pie de página ---------------------------------------- */
+.pie { background-color: var(--cafe-oscuro); color: #e9dcc5; }
+.pie h2, .pie h3 { color: var(--dorado); font-size: 1.15rem; }
+.pie a { color: var(--crema); text-decoration: none; }
+.pie a:hover { color: var(--dorado); text-decoration: underline; }
+.pie .redes a { font-size: 1.4rem; }
+.modal-header { background-color: var(--cafe); color: var(--crema); }
+.modal-header .modal-title { color: var(--crema); }
+
+@media (max-width: 575.98px) {
+  .carrusel-andino .carousel-caption { left: 5%; right: 5%; padding: 1rem; bottom: 15%; }
+  .carrusel-andino .carousel-caption p { font-size: .95rem; }
+  .btn-andino, .btn-andino-borde { width: 100%; }
+  .acciones-carrusel .btn { width: auto; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; scroll-behavior: auto !important; }
+}
+
+
+/* 9. Página de contacto ----------------------------------- */
+html { scroll-padding-top: 90px; }
+
+.carousel-caption .antetitulo, .testimonio .texto-dorado, .pie .texto-dorado { color: var(--dorado); }
+
+.formulario-andino { background-color: #fff; border-top: 4px solid var(--dorado); border-radius: 1rem; box-shadow: 0 6px 18px rgba(74, 44, 29, .1); }
+.formulario-andino .form-label { font-weight: 700; color: var(--cafe); }
+.formulario-andino .form-control, .formulario-andino .form-select { border-color: #a58f7c; padding: .6rem .8rem; }
+.formulario-andino .form-control:focus, .formulario-andino .form-select:focus, .formulario-andino .form-check-input:focus {
+  border-color: var(--dorado-oscuro);
+  box-shadow: 0 0 0 .25rem rgba(201, 151, 63, .35);
+}
+.formulario-andino .form-check-input:checked { background-color: var(--cafe); border-color: var(--cafe); }
+
+.tabla-andino { background-color: #fff; }
+.tabla-andino thead th { background-color: var(--cafe); color: var(--crema); white-space: nowrap; }
+.tabla-andino tbody th { color: var(--cafe); }
+.tabla-andino tbody tr:hover > * { background-color: var(--crema); }
+.tabla-andino a { color: var(--dorado-oscuro); font-weight: 700; }
+
+.mapa { border: 3px solid var(--dorado); border-radius: 1rem; overflow: hidden; }
+.tabla-andino td { white-space: nowrap; }
+
+.modal-body a { color: var(--dorado-oscuro); }
