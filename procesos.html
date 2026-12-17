@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Café Andino | Procesos</title>
+  <meta name="description" content="Conoce las ocho etapas con las que Café Andino procesa su café.">
+  <!-- Bootstrap 5.0 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <!-- Estilos propios: después de Bootstrap -->
+  <link href="css/estilos.css" rel="stylesheet">
+</head>
+<body>
+  <a class="visually-hidden-focusable btn btn-andino position-absolute m-2" href="#contenido">Saltar al contenido</a>
+
+  <!-- ===== Encabezado con navegación ===== -->
+  <header class="sticky-top">
+    <nav class="navbar navbar-expand-lg navbar-andino py-3" aria-label="Navegación principal">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="index.html"><i class="bi bi-cup-hot-fill" aria-hidden="true"></i>Café <span>Andino</span></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menuPrincipal">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="procesos.html">Procesos</a></li>
+            <li class="nav-item"><a class="nav-link" href="productos.html">Productos</a></li>
+            <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <!-- ===== Portada ===== -->
+    <section class="portada portada-procesos d-flex align-items-center py-5">
+      <div class="container py-5">
+        <div class="row">
+          <div class="col-12 col-lg-7">
+            <span class="antetitulo">Procesos</span>
+            <h1 class="mb-3">Del cafetal a la taza, paso a paso</h1>
+            <p class="lead mb-4">Cuidamos cada etapa para que el carácter de la montaña llegue intacto a tu taza.</p>
+            <a href="#etapas" class="btn btn-andino">Ver las etapas</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Ocho etapas ===== -->
+    <section id="etapas" class="py-5" aria-labelledby="titulo-etapas">
+      <div class="container py-lg-4">
+        <div class="text-center mb-5">
+          <span class="antetitulo">Nuestro método</span>
+          <h2 id="titulo-etapas" class="titulo-seccion">Ocho etapas de procesamiento</h2>
+        </div>
+        <div class="row g-4">
+          <div class="col-12 col-sm-6 col-lg-3">
+            <article class="card tarjeta-andino etapa h-100 p-3">
+              <div class="card-body">
+                <div class="d-flex align-items-center justify-content-between mb-3">
+                  <span class="numero">01</span>
+                  <span class="icono-circulo"><i class="bi bi-basket2-fill" aria-hidden="true"></i></span>
+                </div>
+                <h3 class="card-title h5">Recolección</h3>
+                <p class="card-text mb-0">Cosecha manual, cereza por cereza, solo los frutos en su punto rojo de madurez.</p>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-3">
+            <article class="card tarjeta-andino etapa h-100 p-3">
+              <div class="card-body">
+                <div class="d-flex align-items-center justify-content-between mb-3">
+                  <span class="numero">02</span>
+                  <span class="icono-circulo"><i class="bi bi-funnel-fill" aria-hidden="true"></i></span>
+                </div>
+                <h3 class="card-title h5">Selección</h3>
+                <p class="card-text mb-0">Separamos por flotación los granos vanos, verdes o dañados.</p>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-3">
+            <article class="card tarjeta-andino etapa h-100 p-3">
+              <div class="card-body">
+                <div class="d-flex align-items-center justify-content-between mb-3">
+                  <span class="numero">03</span>
+                  <span class="icono-circulo"><i class="bi bi-gear-wide-connected" aria-hidden="true"></i></span>
+                </div>
+                <h3 class="card-title h5">Despulpado</h3>
+                <p class="card-text mb-0">Retiramos la pulpa el mismo día de la cosecha para conservar la frescura.</p>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-3">
+            <article class="card tarjeta-andino etapa h-100 p-3">
+              <div class="card-body">
+                <div class="d-flex align-items-center justify-content-between mb-3">
+                  <span class="numero">04</span>
+                  <span class="icono-circulo"><i class="bi bi-droplet-half" aria-hidden="true"></i></span>
+                </div>
+                <h3 class="card-title h5">Fermentación</h3>
+                <p class="card-text mb-0">Entre 12 y 36 horas en tanques controlados para desarrollar dulzor y acidez.</p>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-3">
+            <article class="card tarjeta-andino etapa h-100 p-3">
+              <div class="card-body">
+                <div class="d-flex align-items-center justify-content-between mb-3">
+                  <span class="numero">05</span>
+                  <span class="icono-circulo"><i class="bi bi-water" aria-hidden="true"></i></span>
+                </div>
+                <h3 class="card-title h5">Lavado</h3>
+                <p class="card-text mb-0">Eliminamos el mucílago con agua limpia y reutilizada en el beneficio ecológico.</p>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-3">
+            <article class="card tarjeta-andino etapa h-100 p-3">
+              <div class="card-body">
+                <div class="d-flex align-items-center justify-content-between mb-3">
+                  <span class="numero">06</span>
+                  <span class="icono-circulo"><i class="bi bi-brightness-high-fill" aria-hidden="true"></i></span>
+                </div>
+                <h3 class="card-title h5">Secado</h3>
+                <p class="card-text mb-0">Secado solar en marquesinas hasta llegar a una humedad de 10 a 12 %.</p>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-3">
+            <article class="card tarjeta-andino etapa h-100 p-3">
+              <div class="card-body">
+                <div class="d-flex align-items-center justify-content-between mb-3">
+                  <span class="numero">07</span>
+                  <span class="icono-circulo"><i class="bi bi-fire" aria-hidden="true"></i></span>
+                </div>
+                <h3 class="card-title h5">Tostión</h3>
+                <p class="card-text mb-0">Perfiles de tueste diseñados por nuestro equipo según el origen de cada lote.</p>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-3">
+            <article class="card tarjeta-andino etapa h-100 p-3">
+              <div class="card-body">
+                <div class="d-flex align-items-center justify-content-between mb-3">
+                  <span class="numero">08</span>
+                  <span class="icono-circulo"><i class="bi bi-box-seam-fill" aria-hidden="true"></i></span>
+                </div>
+                <h3 class="card-title h5">Empaque</h3>
+                <p class="card-text mb-0">Bolsas con válvula desgasificadora y sellado para proteger el aroma.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Control de calidad ===== -->
+    <section class="py-5 bg-crema" aria-labelledby="titulo-calidad">
+      <div class="container py-lg-4">
+        <div class="row g-4 g-lg-5 align-items-center">
+          <div class="col-12 col-lg-6 order-lg-2">
+            <img src="img/calidad.svg" class="img-fluid rounded-3 shadow" alt="Mesa de catación con tres tazas de muestra y sello de calidad aprobado" width="800" height="600">
+          </div>
+          <div class="col-12 col-lg-6 order-lg-1">
+            <span class="antetitulo">Control de calidad</span>
+            <h2 id="titulo-calidad" class="titulo-seccion mb-4">Cada lote pasa por el laboratorio</h2>
+            <p>Antes de salir de la planta, nuestro equipo de catadores certificados evalúa cada lote. Solo se despacha lo que cumple el perfil acordado con el cliente.</p>
+            <div class="row g-3 mt-2">
+              <div class="col-12 col-sm-6 d-flex gap-3 align-items-start"><i class="bi bi-moisture fs-3 texto-dorado" aria-hidden="true"></i><div><h3 class="h6 mb-1">Humedad</h3><p class="small mb-0">Medición entre 10 y 12 %.</p></div></div>
+              <div class="col-12 col-sm-6 d-flex gap-3 align-items-start"><i class="bi bi-rulers fs-3 texto-dorado" aria-hidden="true"></i><div><h3 class="h6 mb-1">Tamaño</h3><p class="small mb-0">Clasificación por malla 15 o superior.</p></div></div>
+              <div class="col-12 col-sm-6 d-flex gap-3 align-items-start"><i class="bi bi-search fs-3 texto-dorado" aria-hidden="true"></i><div><h3 class="h6 mb-1">Defectos</h3><p class="small mb-0">Revisión física de una muestra de 350 g.</p></div></div>
+              <div class="col-12 col-sm-6 d-flex gap-3 align-items-start"><i class="bi bi-cup-straw fs-3 texto-dorado" aria-hidden="true"></i><div><h3 class="h6 mb-1">Catación</h3><p class="small mb-0">Protocolo SCA con puntaje por atributo.</p></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Certificaciones ===== -->
+    <section class="py-5" aria-labelledby="titulo-certificaciones">
+      <div class="container py-lg-4">
+        <div class="text-center mb-5">
+          <span class="antetitulo">Respaldo</span>
+          <h2 id="titulo-certificaciones" class="titulo-seccion">Certificaciones</h2>
+        </div>
+        <div class="row g-4">
+          <div class="col-6 col-lg-3">
+            <div class="sello h-100 p-3 p-md-4 text-center">
+              <i class="bi bi-globe-americas" aria-hidden="true"></i>
+              <h3 class="h6 mt-3 mb-1">Comercio Justo</h3>
+              <p class="small mb-0">Precio mínimo y prima social para las familias.</p>
+            </div>
+          </div>
+          <div class="col-6 col-lg-3">
+            <div class="sello h-100 p-3 p-md-4 text-center">
+              <i class="bi bi-tree-fill" aria-hidden="true"></i>
+              <h3 class="h6 mt-3 mb-1">Rainforest Alliance</h3>
+              <p class="small mb-0">Protección de bosques, agua y fauna.</p>
+            </div>
+          </div>
+          <div class="col-6 col-lg-3">
+            <div class="sello h-100 p-3 p-md-4 text-center">
+              <i class="bi bi-patch-check-fill" aria-hidden="true"></i>
+              <h3 class="h6 mt-3 mb-1">Orgánico</h3>
+              <p class="small mb-0">Cultivo sin agroquímicos de síntesis.</p>
+            </div>
+          </div>
+          <div class="col-6 col-lg-3">
+            <div class="sello h-100 p-3 p-md-4 text-center">
+              <i class="bi bi-award-fill" aria-hidden="true"></i>
+              <h3 class="h6 mt-3 mb-1">Café de Especialidad</h3>
+              <p class="small mb-0">Lotes con más de 84 puntos SCA.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Llamado a agendar visita ===== -->
+    <section class="llamado py-5" aria-labelledby="titulo-visita">
+      <div class="container py-lg-3">
+        <div class="row g-4 align-items-center">
+          <div class="col-12 col-lg-8 text-center text-lg-start">
+            <h2 id="titulo-visita" class="mb-2">Ven a conocer la finca</h2>
+            <p class="mb-0">Recorre el cafetal, el beneficio y el laboratorio de catación con nuestro equipo.</p>
+          </div>
+          <div class="col-12 col-lg-4 text-center text-lg-end">
+            <button type="button" class="btn btn-andino btn-lg" data-bs-toggle="modal" data-bs-target="#modalContacto">Agendar visita</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Pie de página ===== -->
+  <footer id="contacto" class="pie pt-5 pb-4">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-12 col-md-6 col-lg-4">
+          <p class="navbar-brand h4 text-white mb-3"><i class="bi bi-cup-hot-fill texto-dorado" aria-hidden="true"></i> Café Andino</p>
+          <p>Café de altura cultivado por familias andinas, procesado con cuidado y entregado con trazabilidad.</p>
+        </div>
+        <div class="col-6 col-md-6 col-lg-2">
+          <h2>Páginas</h2>
+          <ul class="list-unstyled">
+            <li class="mb-1"><a href="index.html">Inicio</a></li>
+            <li class="mb-1"><a href="procesos.html">Procesos</a></li>
+            <li class="mb-1"><a href="productos.html">Productos</a></li>
+            <li class="mb-1"><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-6 col-lg-3">
+          <h2>Contacto</h2>
+          <address class="mb-0">
+            <p class="mb-1"><i class="bi bi-geo-alt-fill me-1" aria-hidden="true"></i>Km 12 vía La Montaña, Andes</p>
+            <p class="mb-1"><i class="bi bi-telephone-fill me-1" aria-hidden="true"></i>+57 300 000 0000</p>
+            <p class="mb-1 text-break"><i class="bi bi-envelope-fill me-1" aria-hidden="true"></i><a href="mailto:ventas@cafeandino.example">ventas@cafeandino.example</a></p>
+          </address>
+        </div>
+        <div class="col-12 col-md-6 col-lg-3">
+          <h2>Horario</h2>
+          <p class="mb-2">Lunes a viernes, 8:00 a. m. – 5:00 p. m.<br>Sábados, 8:00 a. m. – 12:00 m.</p>
+          <div class="redes d-flex gap-3">
+            <a href="#contacto" aria-label="Instagram de Café Andino"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+            <a href="#contacto" aria-label="Facebook de Café Andino"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+            <a href="#contacto" aria-label="WhatsApp de Café Andino"><i class="bi bi-whatsapp" aria-hidden="true"></i></a>
+          </div>
+        </div>
+      </div>
+      <hr class="border-secondary">
+      <p class="small mb-0 text-center">© 2026 Café Andino. Proyecto académico.</p>
+    </div>
+  </footer>
+
+  <!-- ===== Modal de contacto (destino de los botones de acción) ===== -->
+  <div class="modal fade" id="modalContacto" tabindex="-1" aria-labelledby="tituloModalContacto" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title h5" id="tituloModalContacto">Agenda tu visita o cotización</h2>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body">
+          <p>Escríbenos o llámanos y un asesor te responderá en menos de 24 horas hábiles.</p>
+          <ul class="list-unstyled mb-0">
+            <li class="mb-2"><i class="bi bi-telephone-fill texto-dorado me-2" aria-hidden="true"></i>+57 300 000 0000</li>
+            <li class="mb-2"><i class="bi bi-envelope-fill texto-dorado me-2" aria-hidden="true"></i><a href="mailto:ventas@cafeandino.example">ventas@cafeandino.example</a></li>
+            <li><i class="bi bi-whatsapp texto-dorado me-2" aria-hidden="true"></i>WhatsApp: +57 300 000 0000</li>
+          </ul>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-andino-borde oscuro" data-bs-dismiss="modal">Cerrar</button>
+          <a href="contacto.html#visita" class="btn btn-andino">Ir al formulario</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Paquete JavaScript de Bootstrap 5.0 (menú colapsable, carrusel y modal) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

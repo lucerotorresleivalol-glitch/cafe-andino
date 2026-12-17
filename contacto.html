@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Café Andino | Contacto</title>
+  <meta name="description" content="Contacta a Café Andino: cotizaciones, muestras, visitas a la finca, horarios y ubicación.">
+  <!-- Bootstrap 5.0 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <!-- Estilos propios: después de Bootstrap -->
+  <link href="css/estilos.css" rel="stylesheet">
+</head>
+<body>
+  <a class="visually-hidden-focusable btn btn-andino position-absolute m-2" href="#contenido">Saltar al contenido</a>
+
+  <!-- ===== Encabezado con navegación ===== -->
+  <header class="sticky-top">
+    <nav class="navbar navbar-expand-lg navbar-andino py-3" aria-label="Navegación principal">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="index.html"><i class="bi bi-cup-hot-fill" aria-hidden="true"></i>Café <span>Andino</span></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menuPrincipal">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="procesos.html">Procesos</a></li>
+            <li class="nav-item"><a class="nav-link" href="productos.html">Productos</a></li>
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <!-- ===== Carrusel principal ===== -->
+    <section aria-label="Destacados">
+      <div id="carruselContacto" class="carousel slide carrusel-andino" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#carruselContacto" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Diapositiva 1"></button>
+          <button type="button" data-bs-target="#carruselContacto" data-bs-slide-to="1" aria-label="Diapositiva 2"></button>
+          <button type="button" data-bs-target="#carruselContacto" data-bs-slide-to="2" aria-label="Diapositiva 3"></button>
+        </div>
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="img/carrusel-contacto.svg" class="d-block w-100" alt="Fachada de la tienda Café Andino con toldo y vitrinas">
+            <div class="carousel-caption">
+              <span class="antetitulo">Contacto</span>
+              <h1>Hablemos de café</h1>
+              <p class="d-none d-sm-block">Cuéntanos qué necesitas y te respondemos en menos de 24 horas hábiles.</p>
+              <a href="#formulario" class="btn btn-andino">Escríbenos</a>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="img/carrusel-1.svg" class="d-block w-100" alt="Cafetales con cerezas maduras en las montañas andinas">
+            <div class="carousel-caption">
+              <span class="antetitulo">Visitas</span>
+              <h2>Ven a conocer la finca</h2>
+              <p class="d-none d-sm-block">Recorre el cafetal, el beneficio y el laboratorio de catación.</p>
+              <a href="#visita" class="btn btn-andino">Agendar visita</a>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="img/carrusel-3.svg" class="d-block w-100" alt="Bodega con sacos de café listos para despacho">
+            <div class="carousel-caption">
+              <span class="antetitulo">Pedidos</span>
+              <h2>Llevamos tu café a donde estés</h2>
+              <p class="d-none d-sm-block">Consulta presentaciones, pedidos mínimos y tiempos de entrega.</p>
+              <a href="#tablas" class="btn btn-andino">Ver tiempos de entrega</a>
+            </div>
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carruselContacto" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Anterior</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carruselContacto" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Siguiente</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- ===== Franja de indicadores ===== -->
+    <section class="franja-indicadores py-5" aria-label="Indicadores de atención">
+      <div class="container">
+        <div class="row g-4 text-center">
+          <div class="col-6 col-md-3"><p class="cifra mb-1">24 h</p><p class="mb-0">para responderte</p></div>
+          <div class="col-6 col-md-3"><p class="cifra mb-1">3</p><p class="mb-0">canales de atención</p></div>
+          <div class="col-6 col-md-3"><p class="cifra mb-1">2</p><p class="mb-0">recorridos por día</p></div>
+          <div class="col-6 col-md-3"><p class="cifra mb-1">100 g</p><p class="mb-0">en cada muestra</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Servicios ===== -->
+    <section class="py-5" aria-labelledby="titulo-servicios">
+      <div class="container py-lg-4">
+        <div class="text-center mb-5">
+          <span class="antetitulo">Cómo te ayudamos</span>
+          <h2 id="titulo-servicios" class="titulo-seccion">Servicios de atención</h2>
+        </div>
+        <div class="row g-4 justify-content-center">
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card tarjeta-andino h-100 text-center p-4">
+              <div class="card-body d-flex flex-column align-items-center">
+                <span class="icono-circulo mb-3"><i class="bi bi-receipt" aria-hidden="true"></i></span>
+                <h3 class="card-title h4">Cotizaciones</h3>
+                <p class="card-text flex-grow-1">Precios por volumen para cafeterías, tiendas, oficinas y exportadores.</p>
+                <a href="contacto.html?motivo=cotizacion#formulario" class="btn btn-andino-borde oscuro mt-2">Pedir cotización</a>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card tarjeta-andino h-100 text-center p-4">
+              <div class="card-body d-flex flex-column align-items-center">
+                <span class="icono-circulo mb-3"><i class="bi bi-box2-heart" aria-hidden="true"></i></span>
+                <h3 class="card-title h4">Muestras</h3>
+                <p class="card-text flex-grow-1">Prueba los cafés que te interesan antes de hacer tu primer pedido.</p>
+                <a href="contacto.html?motivo=muestras#formulario" class="btn btn-andino-borde oscuro mt-2">Pedir muestras</a>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card tarjeta-andino h-100 text-center p-4">
+              <div class="card-body d-flex flex-column align-items-center">
+                <span class="icono-circulo mb-3"><i class="bi bi-signpost-split" aria-hidden="true"></i></span>
+                <h3 class="card-title h4">Visitas a la finca</h3>
+                <p class="card-text flex-grow-1">Recorridos guiados de lunes a viernes, con catación al final.</p>
+                <a href="#visita" class="btn btn-andino-borde oscuro mt-2">Agendar visita</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Formularios ===== -->
+    <section class="py-5 bg-crema" aria-labelledby="titulo-formularios">
+      <div class="container py-lg-4">
+        <div class="text-center mb-5">
+          <span class="antetitulo">Escríbenos</span>
+          <h2 id="titulo-formularios" class="titulo-seccion">Cuéntanos qué necesitas</h2>
+          <p class="mt-3 mb-0">Los campos con * son obligatorios.</p>
+        </div>
+        <div class="row g-4">
+          <!-- Formulario 1: cotizaciones, muestras y consultas -->
+          <div class="col-12 col-lg-7">
+            <form id="formulario" class="formulario-andino h-100 p-4 p-md-5" novalidate aria-labelledby="titulo-form-contacto">
+              <h3 id="titulo-form-contacto" class="h4 mb-4">Cotizaciones y consultas</h3>
+              <div class="row g-3">
+                <div class="col-12 col-md-6">
+                  <label for="nombre" class="form-label">Nombre completo *</label>
+                  <input type="text" class="form-control" id="nombre" name="nombre" autocomplete="name" required>
+                  <div class="invalid-feedback">Escribe tu nombre.</div>
+                </div>
+                <div class="col-12 col-md-6">
+                  <label for="correo" class="form-label">Correo electrónico *</label>
+                  <input type="email" class="form-control" id="correo" name="correo" autocomplete="email" required>
+                  <div class="invalid-feedback">Escribe un correo válido, como nombre@correo.com.</div>
+                </div>
+                <div class="col-12 col-md-6">
+                  <label for="motivo" class="form-label">Motivo *</label>
+                  <select class="form-select" id="motivo" name="motivo" required>
+                    <option value="">Elige una opción</option>
+                    <option value="cotizacion">Solicitar cotización</option>
+                    <option value="muestras">Solicitar muestras</option>
+                    <option value="consulta">Otra consulta</option>
+                  </select>
+                  <div class="invalid-feedback">Elige el motivo.</div>
+                </div>
+                <div class="col-12 col-md-6">
+                  <label for="producto" class="form-label">Producto</label>
+                  <select class="form-select" id="producto" name="producto">
+                    <option value="">Varios o aún no lo sé</option>
+                    <option value="origen">Andino Origen</option>
+                    <option value="tostado">Tostado Medio</option>
+                    <option value="familiar">Familiar</option>
+                    <option value="verde">Café Verde Exportación</option>
+                    <option value="capsulas">Cápsulas Andinas</option>
+                    <option value="especial">Edición Especial</option>
+                  </select>
+                </div>
+                <div class="col-12">
+                  <label for="mensaje" class="form-label">Mensaje *</label>
+                  <textarea class="form-control" id="mensaje" name="mensaje" rows="4" required></textarea>
+                  <div class="invalid-feedback">Cuéntanos qué necesitas.</div>
+                </div>
+                <div class="col-12">
+                  <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="acepto" name="acepto" required>
+                    <label class="form-check-label" for="acepto">Acepto que usen mis datos para responder esta solicitud. *</label>
+                    <div class="invalid-feedback">Necesitamos tu autorización para responderte.</div>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <button type="submit" class="btn btn-andino">Enviar solicitud</button>
+                </div>
+              </div>
+              <div role="status"><p class="aviso alert alert-success d-none mt-4 mb-0">Formulario completo. Este sitio es una demostración académica: tus datos no se enviaron ni se guardaron.</p></div>
+            </form>
+          </div>
+          <!-- Formulario 2: visita a la finca -->
+          <div class="col-12 col-lg-5">
+            <form id="visita" class="formulario-andino h-100 p-4 p-md-5" novalidate aria-labelledby="titulo-form-visita">
+              <h3 id="titulo-form-visita" class="h4 mb-4">Agenda tu visita</h3>
+              <div class="row g-3">
+                <div class="col-12">
+                  <label for="visitaNombre" class="form-label">Nombre completo *</label>
+                  <input type="text" class="form-control" id="visitaNombre" name="nombre" autocomplete="name" required>
+                  <div class="invalid-feedback">Escribe tu nombre.</div>
+                </div>
+                <div class="col-12">
+                  <label for="visitaTelefono" class="form-label">Teléfono *</label>
+                  <input type="tel" class="form-control" id="visitaTelefono" name="telefono" autocomplete="tel" pattern="[0-9+ ]{7,16}" required>
+                  <div class="invalid-feedback">Escribe un teléfono de 7 dígitos o más.</div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-12">
+                  <label for="visitaFecha" class="form-label">Fecha *</label>
+                  <input type="date" class="form-control" id="visitaFecha" name="fecha" required>
+                  <div class="invalid-feedback">Elige una fecha desde mañana, de lunes a viernes.</div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-12">
+                  <label for="visitaPersonas" class="form-label">Personas (máximo 15) *</label>
+                  <input type="number" class="form-control" id="visitaPersonas" name="personas" min="1" max="15" required>
+                  <div class="invalid-feedback">Indica entre 1 y 15 personas.</div>
+                </div>
+                <div class="col-12">
+                  <fieldset>
+                    <legend class="form-label fs-6 mb-1">Horario</legend>
+                    <div class="form-check form-check-inline">
+                      <input class="form-check-input" type="radio" name="hora" id="hora9" value="9:00" checked>
+                      <label class="form-check-label" for="hora9">9:00 a. m.</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                      <input class="form-check-input" type="radio" name="hora" id="hora14" value="14:00">
+                      <label class="form-check-label" for="hora14">2:00 p. m.</label>
+                    </div>
+                  </fieldset>
+                </div>
+                <div class="col-12">
+                  <button type="submit" class="btn btn-andino">Agendar visita</button>
+                </div>
+              </div>
+              <div role="status"><p class="aviso alert alert-success d-none mt-4 mb-0">Formulario completo. Este sitio es una demostración académica: la visita no quedó registrada.</p></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Tablas ===== -->
+    <section id="tablas" class="py-5" aria-labelledby="titulo-tablas">
+      <div class="container py-lg-4">
+        <div class="text-center mb-5">
+          <span class="antetitulo">Información útil</span>
+          <h2 id="titulo-tablas" class="titulo-seccion">Entregas y horarios</h2>
+        </div>
+        <h3 class="h4 mb-3">Pedidos y tiempos de entrega nacionales</h3>
+        <div class="table-responsive mb-5" tabindex="0" role="region" aria-label="Tabla de pedidos y tiempos de entrega">
+          <table class="table tabla-andino align-middle mb-0">
+            <thead>
+              <tr><th scope="col">Producto</th><th scope="col">Presentación</th><th scope="col">Pedido mínimo</th><th scope="col">Entrega</th><th scope="col">Cotizar</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Andino Origen</th>
+                <td>Grano, 500 g</td>
+                <td>10 bolsas</td>
+                <td>2 a 4 días hábiles</td>
+                <td><a href="contacto.html?motivo=cotizacion&amp;producto=origen#formulario" aria-label="Cotizar Andino Origen">Cotizar</a></td>
+              </tr>
+              <tr>
+                <th scope="row">Tostado Medio</th>
+                <td>Molido, 250 g</td>
+                <td>20 bolsas</td>
+                <td>2 a 4 días hábiles</td>
+                <td><a href="contacto.html?motivo=cotizacion&amp;producto=tostado#formulario" aria-label="Cotizar Tostado Medio">Cotizar</a></td>
+              </tr>
+              <tr>
+                <th scope="row">Familiar</th>
+                <td>Molido, 1 kg</td>
+                <td>6 bolsas</td>
+                <td>2 a 4 días hábiles</td>
+                <td><a href="contacto.html?motivo=cotizacion&amp;producto=familiar#formulario" aria-label="Cotizar Familiar">Cotizar</a></td>
+              </tr>
+              <tr>
+                <th scope="row">Café Verde Exportación</th>
+                <td>Saco, 70 kg</td>
+                <td>1 saco</td>
+                <td>8 a 12 días hábiles</td>
+                <td><a href="contacto.html?motivo=cotizacion&amp;producto=verde#formulario" aria-label="Cotizar Café Verde Exportación">Cotizar</a></td>
+              </tr>
+              <tr>
+                <th scope="row">Cápsulas Andinas</th>
+                <td>Caja, 10 cápsulas</td>
+                <td>12 cajas</td>
+                <td>3 a 5 días hábiles</td>
+                <td><a href="contacto.html?motivo=cotizacion&amp;producto=capsulas#formulario" aria-label="Cotizar Cápsulas Andinas">Cotizar</a></td>
+              </tr>
+              <tr>
+                <th scope="row">Edición Especial</th>
+                <td>Lata, 340 g</td>
+                <td>6 latas</td>
+                <td>3 a 5 días hábiles</td>
+                <td><a href="contacto.html?motivo=cotizacion&amp;producto=especial#formulario" aria-label="Cotizar Edición Especial">Cotizar</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <h3 class="h4 mb-3">Horarios de atención</h3>
+        <div class="table-responsive" tabindex="0" role="region" aria-label="Tabla de horarios de atención">
+          <table class="table tabla-andino align-middle mb-0">
+            <thead>
+              <tr><th scope="col">Servicio</th><th scope="col">Lunes a viernes</th><th scope="col">Sábado</th><th scope="col">Domingo</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Teléfono, correo y WhatsApp</th><td>8:00 a. m. – 5:00 p. m.</td><td>8:00 a. m. – 12:00 m.</td><td>Cerrado</td></tr>
+              <tr><th scope="row">Visitas a la finca</th><td>9:00 a. m. y 2:00 p. m.</td><td>Cerrado</td><td>Cerrado</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Mapa ===== -->
+    <section id="ubicacion" class="py-5 bg-crema" aria-labelledby="titulo-mapa">
+      <div class="container py-lg-4">
+        <div class="row g-4 align-items-center">
+          <div class="col-12 col-lg-4">
+            <span class="antetitulo">Ubicación</span>
+            <h2 id="titulo-mapa" class="titulo-seccion mb-4">Dónde estamos</h2>
+            <p class="d-flex gap-2"><i class="bi bi-geo-alt-fill texto-dorado" aria-hidden="true"></i><span>Km 12 vía La Montaña, Andes, Antioquia, Colombia</span></p>
+            <p>El mapa muestra el municipio de Andes. Te enviamos las indicaciones para llegar a la finca al confirmar tu visita.</p>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Andes%2C+Antioquia%2C+Colombia" class="btn btn-andino-borde oscuro" target="_blank" rel="noopener">Abrir en Google Maps</a>
+          </div>
+          <div class="col-12 col-lg-8">
+            <div class="mapa ratio ratio-4x3">
+              <iframe src="https://maps.google.com/maps?q=Andes%2C%20Antioquia%2C%20Colombia&amp;hl=es&amp;z=13&amp;output=embed" title="Mapa de Andes, Antioquia, Colombia" loading="lazy" allowfullscreen></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Nosotros ===== -->
+    <section id="nosotros" class="py-5" aria-labelledby="titulo-nosotros">
+      <div class="container py-lg-4">
+        <div class="row g-4 g-lg-5 align-items-center">
+          <div class="col-12 col-lg-6">
+            <img src="img/equipo.svg" class="img-fluid rounded-3 shadow" alt="Dos personas del equipo de Café Andino atienden detrás del mostrador" width="800" height="600" loading="lazy">
+          </div>
+          <div class="col-12 col-lg-6">
+            <span class="antetitulo">Nosotros</span>
+            <h2 id="titulo-nosotros" class="titulo-seccion mb-4">El equipo que te atiende</h2>
+            <p>Somos una cooperativa de familias caficultoras. Quien responde tu mensaje conoce la finca, el tueste y los lotes disponibles, así que puede recomendarte el café adecuado para tu negocio.</p>
+            <ul class="list-unstyled my-4">
+              <li class="d-flex align-items-start gap-2 mb-2"><i class="bi bi-check-circle-fill texto-dorado" aria-hidden="true"></i>Asesoría para elegir café y molienda.</li>
+              <li class="d-flex align-items-start gap-2 mb-2"><i class="bi bi-check-circle-fill texto-dorado" aria-hidden="true"></i>Seguimiento de cada pedido hasta la entrega.</li>
+              <li class="d-flex align-items-start gap-2"><i class="bi bi-check-circle-fill texto-dorado" aria-hidden="true"></i>Acompañamiento en trámites de exportación.</li>
+            </ul>
+            <a href="index.html#nosotros" class="btn btn-andino-borde oscuro">Conoce nuestra historia</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Testimonios ===== -->
+    <section class="py-5 bg-cafe" aria-labelledby="titulo-testimonios">
+      <div class="container py-lg-4">
+        <div class="text-center mb-5">
+          <span class="antetitulo">Testimonios</span>
+          <h2 id="titulo-testimonios" class="titulo-seccion text-white">Así atendemos a nuestros clientes</h2>
+        </div>
+        <div class="row g-4 justify-content-center">
+          <div class="col-12 col-md-6 col-lg-4">
+            <figure class="testimonio h-100 p-4 mb-0">
+              <div class="texto-dorado mb-2" role="img" aria-label="5 de 5 estrellas"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+              <blockquote class="mb-3">«Pedí una cotización en la mañana y en la tarde ya tenía precios y tiempos de entrega.»</blockquote>
+              <figcaption>Carolina Mejía · Café del Parque</figcaption>
+            </figure>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <figure class="testimonio h-100 p-4 mb-0">
+              <div class="texto-dorado mb-2" role="img" aria-label="5 de 5 estrellas"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+              <blockquote class="mb-3">«Las muestras llegaron bien marcadas y nos ayudaron a elegir el café de la casa.»</blockquote>
+              <figcaption>Julián Torres · Panadería Trigal</figcaption>
+            </figure>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <figure class="testimonio h-100 p-4 mb-0">
+              <div class="texto-dorado mb-2" role="img" aria-label="5 de 5 estrellas"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+              <blockquote class="mb-3">«Agendar la visita fue muy fácil y el equipo resolvió todas nuestras dudas.»</blockquote>
+              <figcaption>Sofía Cárdenas · Colectivo Barista</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Llamado a cotización ===== -->
+    <section class="llamado py-5" aria-labelledby="titulo-cotizar">
+      <div class="container py-lg-3">
+        <div class="row g-4 align-items-center">
+          <div class="col-12 col-lg-8 text-center text-lg-start">
+            <h2 id="titulo-cotizar" class="mb-2">¿Ya sabes qué café necesitas?</h2>
+            <p class="mb-0">Dinos el producto y la cantidad, y preparamos tu cotización.</p>
+          </div>
+          <div class="col-12 col-lg-4 text-center text-lg-end">
+            <a href="contacto.html?motivo=cotizacion#formulario" class="btn btn-andino btn-lg">Solicitar cotización</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Pie de página ===== -->
+  <footer id="contacto" class="pie pt-5 pb-4">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-12 col-md-6 col-lg-4">
+          <p class="navbar-brand h4 text-white mb-3"><i class="bi bi-cup-hot-fill texto-dorado" aria-hidden="true"></i> Café Andino</p>
+          <p>Café de altura cultivado por familias andinas, procesado con cuidado y entregado con trazabilidad.</p>
+        </div>
+        <div class="col-6 col-md-6 col-lg-2">
+          <h2>Páginas</h2>
+          <ul class="list-unstyled">
+            <li class="mb-1"><a href="index.html">Inicio</a></li>
+            <li class="mb-1"><a href="procesos.html">Procesos</a></li>
+            <li class="mb-1"><a href="productos.html">Productos</a></li>
+            <li class="mb-1"><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-6 col-lg-3">
+          <h2>Contacto</h2>
+          <address class="mb-0">
+            <p class="mb-1"><i class="bi bi-geo-alt-fill me-1" aria-hidden="true"></i>Km 12 vía La Montaña, Andes</p>
+            <p class="mb-1"><i class="bi bi-telephone-fill me-1" aria-hidden="true"></i>+57 300 000 0000</p>
+            <p class="mb-1 text-break"><i class="bi bi-envelope-fill me-1" aria-hidden="true"></i><a href="mailto:ventas@cafeandino.example">ventas@cafeandino.example</a></p>
+          </address>
+        </div>
+        <div class="col-12 col-md-6 col-lg-3">
+          <h2>Horario</h2>
+          <p class="mb-2">Lunes a viernes, 8:00 a. m. – 5:00 p. m.<br>Sábados, 8:00 a. m. – 12:00 m.</p>
+          <div class="redes d-flex gap-3">
+            <a href="#contacto" aria-label="Instagram de Café Andino"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+            <a href="#contacto" aria-label="Facebook de Café Andino"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+            <a href="#contacto" aria-label="WhatsApp de Café Andino"><i class="bi bi-whatsapp" aria-hidden="true"></i></a>
+          </div>
+        </div>
+      </div>
+      <hr class="border-secondary">
+      <p class="small mb-0 text-center">© 2026 Café Andino. Proyecto académico.</p>
+    </div>
+  </footer>
+
+  <!-- Paquete JavaScript de Bootstrap 5.0 (menú colapsable y carrusel) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/contacto.js"></script>
+</body>
+</html>

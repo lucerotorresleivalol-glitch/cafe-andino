@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Café Andino | Productos</title>
+  <meta name="description" content="Catálogo de cafés Café Andino: grano, molido, verde, cápsulas y ediciones especiales.">
+  <!-- Bootstrap 5.0 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <!-- Estilos propios: después de Bootstrap -->
+  <link href="css/estilos.css" rel="stylesheet">
+</head>
+<body>
+  <a class="visually-hidden-focusable btn btn-andino position-absolute m-2" href="#contenido">Saltar al contenido</a>
+
+  <!-- ===== Encabezado con navegación ===== -->
+  <header class="sticky-top">
+    <nav class="navbar navbar-expand-lg navbar-andino py-3" aria-label="Navegación principal">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="index.html"><i class="bi bi-cup-hot-fill" aria-hidden="true"></i>Café <span>Andino</span></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menuPrincipal">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="procesos.html">Procesos</a></li>
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="productos.html">Productos</a></li>
+            <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <!-- ===== Portada con imagen de fondo ===== -->
+    <section class="portada portada-productos d-flex align-items-center py-5">
+      <div class="container py-5">
+        <div class="row">
+          <div class="col-12 col-lg-7">
+            <span class="antetitulo">Productos</span>
+            <h1 class="mb-3">Cafés para cada momento y cada negocio</h1>
+            <p class="lead mb-4">Del grano verde para tostadores a la cápsula lista para tu máquina: todos con el sello de la montaña.</p>
+            <a href="#catalogo" class="btn btn-andino">Ver catálogo</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Catálogo ===== -->
+    <section id="catalogo" class="py-5" aria-labelledby="titulo-catalogo">
+      <div class="container py-lg-4">
+        <div class="text-center mb-5">
+          <span class="antetitulo">Catálogo</span>
+          <h2 id="titulo-catalogo" class="titulo-seccion">Nuestros productos</h2>
+        </div>
+        <div class="row g-4">
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card tarjeta-andino h-100">
+              <img src="img/p-origen.svg" class="card-img-top img-fluid" alt="Bolsa negra de café Andino Origen en grano, 500 gramos" width="800" height="600" loading="lazy">
+              <div class="card-body d-flex flex-column">
+                <span class="presentacion align-self-start mb-2">Grano entero · 500 g</span>
+                <h3 class="card-title h4">Andino Origen</h3>
+                <p class="card-text flex-grow-1">Café de un solo origen con notas de panela y cacao. Ideal para métodos de filtrado.</p>
+                <button type="button" class="btn btn-andino mt-2 align-self-start" data-bs-toggle="modal" data-bs-target="#modalContacto" aria-label="Cotizar Andino Origen">Cotizar</button>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card tarjeta-andino h-100">
+              <img src="img/p-tostado.svg" class="card-img-top img-fluid" alt="Bolsa oscura de café Tostado Medio molido, 250 gramos" width="800" height="600" loading="lazy">
+              <div class="card-body d-flex flex-column">
+                <span class="presentacion align-self-start mb-2">Molido · 250 g</span>
+                <h3 class="card-title h4">Tostado Medio</h3>
+                <p class="card-text flex-grow-1">Molienda media, cuerpo balanceado y acidez suave para cafetera de goteo o prensa francesa.</p>
+                <button type="button" class="btn btn-andino mt-2 align-self-start" data-bs-toggle="modal" data-bs-target="#modalContacto" aria-label="Cotizar Tostado Medio">Cotizar</button>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card tarjeta-andino h-100">
+              <img src="img/p-familiar.svg" class="card-img-top img-fluid" alt="Bolsa café claro de café Familiar molido, 1 kilogramo" width="800" height="600" loading="lazy">
+              <div class="card-body d-flex flex-column">
+                <span class="presentacion align-self-start mb-2">Molido · 1 kg</span>
+                <h3 class="card-title h4">Familiar</h3>
+                <p class="card-text flex-grow-1">Presentación rendidora para el hogar o la oficina, con sabor tradicional y aroma intenso.</p>
+                <button type="button" class="btn btn-andino mt-2 align-self-start" data-bs-toggle="modal" data-bs-target="#modalContacto" aria-label="Cotizar Familiar">Cotizar</button>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card tarjeta-andino h-100">
+              <img src="img/p-verde.svg" class="card-img-top img-fluid" alt="Saco de fique de café verde para exportación, 70 kilogramos" width="800" height="600" loading="lazy">
+              <div class="card-body d-flex flex-column">
+                <span class="presentacion align-self-start mb-2">Saco de fique · 70 kg</span>
+                <h3 class="card-title h4">Café Verde Exportación</h3>
+                <p class="card-text flex-grow-1">Café pergamino trillado, malla 15+, listo para tostadores y exportadores.</p>
+                <button type="button" class="btn btn-andino mt-2 align-self-start" data-bs-toggle="modal" data-bs-target="#modalContacto" aria-label="Cotizar Café Verde Exportación">Cotizar</button>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card tarjeta-andino h-100">
+              <img src="img/p-capsulas.svg" class="card-img-top img-fluid" alt="Caja café oscuro con diez cápsulas de café Andino" width="800" height="600" loading="lazy">
+              <div class="card-body d-flex flex-column">
+                <span class="presentacion align-self-start mb-2">Caja · 10 cápsulas</span>
+                <h3 class="card-title h4">Cápsulas Andinas</h3>
+                <p class="card-text flex-grow-1">Compatibles con las máquinas más comunes. Espresso intenso con crema persistente.</p>
+                <button type="button" class="btn btn-andino mt-2 align-self-start" data-bs-toggle="modal" data-bs-target="#modalContacto" aria-label="Cotizar Cápsulas Andinas">Cotizar</button>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card tarjeta-andino h-100">
+              <img src="img/p-especial.svg" class="card-img-top img-fluid" alt="Lata verde de café Edición Especial, 340 gramos" width="800" height="600" loading="lazy">
+              <div class="card-body d-flex flex-column">
+                <span class="presentacion align-self-start mb-2">Lata · 340 g</span>
+                <h3 class="card-title h4">Edición Especial</h3>
+                <p class="card-text flex-grow-1">Microlote de 87 puntos SCA con notas florales y frutos rojos. Producción limitada.</p>
+                <button type="button" class="btn btn-andino mt-2 align-self-start" data-bs-toggle="modal" data-bs-target="#modalContacto" aria-label="Cotizar Edición Especial">Cotizar</button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Llamado a solicitar muestras ===== -->
+    <section class="llamado py-5" aria-labelledby="titulo-muestras">
+      <div class="container py-lg-3">
+        <div class="row g-4 align-items-center">
+          <div class="col-12 col-lg-8 text-center text-lg-start">
+            <h2 id="titulo-muestras" class="mb-2">Prueba antes de comprar</h2>
+            <p class="mb-0">Te enviamos muestras de 100 g de los cafés que te interesen, sin costo para negocios.</p>
+          </div>
+          <div class="col-12 col-lg-4 text-center text-lg-end">
+            <a href="contacto.html?motivo=muestras#formulario" class="btn btn-andino btn-lg">Solicitar muestras</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Pie de página ===== -->
+  <footer id="contacto" class="pie pt-5 pb-4">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-12 col-md-6 col-lg-4">
+          <p class="navbar-brand h4 text-white mb-3"><i class="bi bi-cup-hot-fill texto-dorado" aria-hidden="true"></i> Café Andino</p>
+          <p>Café de altura cultivado por familias andinas, procesado con cuidado y entregado con trazabilidad.</p>
+        </div>
+        <div class="col-6 col-md-6 col-lg-2">
+          <h2>Páginas</h2>
+          <ul class="list-unstyled">
+            <li class="mb-1"><a href="index.html">Inicio</a></li>
+            <li class="mb-1"><a href="procesos.html">Procesos</a></li>
+            <li class="mb-1"><a href="productos.html">Productos</a></li>
+            <li class="mb-1"><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-6 col-lg-3">
+          <h2>Contacto</h2>
+          <address class="mb-0">
+            <p class="mb-1"><i class="bi bi-geo-alt-fill me-1" aria-hidden="true"></i>Km 12 vía La Montaña, Andes</p>
+            <p class="mb-1"><i class="bi bi-telephone-fill me-1" aria-hidden="true"></i>+57 300 000 0000</p>
+            <p class="mb-1 text-break"><i class="bi bi-envelope-fill me-1" aria-hidden="true"></i><a href="mailto:ventas@cafeandino.example">ventas@cafeandino.example</a></p>
+          </address>
+        </div>
+        <div class="col-12 col-md-6 col-lg-3">
+          <h2>Horario</h2>
+          <p class="mb-2">Lunes a viernes, 8:00 a. m. – 5:00 p. m.<br>Sábados, 8:00 a. m. – 12:00 m.</p>
+          <div class="redes d-flex gap-3">
+            <a href="#contacto" aria-label="Instagram de Café Andino"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+            <a href="#contacto" aria-label="Facebook de Café Andino"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+            <a href="#contacto" aria-label="WhatsApp de Café Andino"><i class="bi bi-whatsapp" aria-hidden="true"></i></a>
+          </div>
+        </div>
+      </div>
+      <hr class="border-secondary">
+      <p class="small mb-0 text-center">© 2026 Café Andino. Proyecto académico.</p>
+    </div>
+  </footer>
+
+  <!-- ===== Modal de contacto (destino de los botones de acción) ===== -->
+  <div class="modal fade" id="modalContacto" tabindex="-1" aria-labelledby="tituloModalContacto" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title h5" id="tituloModalContacto">Solicita tu cotización</h2>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body">
+          <p>Escríbenos o llámanos y un asesor te responderá en menos de 24 horas hábiles.</p>
+          <ul class="list-unstyled mb-0">
+            <li class="mb-2"><i class="bi bi-telephone-fill texto-dorado me-2" aria-hidden="true"></i>+57 300 000 0000</li>
+            <li class="mb-2"><i class="bi bi-envelope-fill texto-dorado me-2" aria-hidden="true"></i><a href="mailto:ventas@cafeandino.example">ventas@cafeandino.example</a></li>
+            <li><i class="bi bi-whatsapp texto-dorado me-2" aria-hidden="true"></i>WhatsApp: +57 300 000 0000</li>
+          </ul>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-andino-borde oscuro" data-bs-dismiss="modal">Cerrar</button>
+          <a href="contacto.html?motivo=cotizacion#formulario" class="btn btn-andino">Ir al formulario</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Paquete JavaScript de Bootstrap 5.0 (menú colapsable, carrusel y modal) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Café Andino | Inicio</title>
+  <meta name="description" content="Café Andino: café de altura cultivado, procesado y exportado desde las montañas andinas.">
+  <!-- Bootstrap 5.0 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <!-- Estilos propios: después de Bootstrap -->
+  <link href="css/estilos.css" rel="stylesheet">
+</head>
+<body>
+  <a class="visually-hidden-focusable btn btn-andino position-absolute m-2" href="#contenido">Saltar al contenido</a>
+
+  <!-- ===== Encabezado con navegación ===== -->
+  <header class="sticky-top">
+    <nav class="navbar navbar-expand-lg navbar-andino py-3" aria-label="Navegación principal">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="index.html"><i class="bi bi-cup-hot-fill" aria-hidden="true"></i>Café <span>Andino</span></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menuPrincipal">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="procesos.html">Procesos</a></li>
+            <li class="nav-item"><a class="nav-link" href="productos.html">Productos</a></li>
+            <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <h1 class="visually-hidden">Café Andino: café de altura</h1>
+    <!-- ===== Carrusel principal ===== -->
+    <section aria-label="Destacados">
+      <div id="carruselInicio" class="carousel slide carrusel-andino" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#carruselInicio" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Diapositiva 1"></button>
+          <button type="button" data-bs-target="#carruselInicio" data-bs-slide-to="1" aria-label="Diapositiva 2"></button>
+          <button type="button" data-bs-target="#carruselInicio" data-bs-slide-to="2" aria-label="Diapositiva 3"></button>
+        </div>
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="img/carrusel-1.svg" class="d-block w-100" alt="Cafetales con cerezas maduras en las laderas de las montañas andinas">
+            <div class="carousel-caption">
+              <span class="antetitulo">Desde 1987</span>
+              <h2>Café de altura, cultivado con paciencia</h2>
+              <p class="d-none d-sm-block">Fincas familiares entre 1.600 y 2.100 m s. n. m.</p>
+              <a href="procesos.html" class="btn btn-andino">Conoce el proceso</a>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="img/carrusel-2.svg" class="d-block w-100" alt="Taza de café recién preparado rodeada de granos tostados">
+            <div class="carousel-caption">
+              <span class="antetitulo">Tostión artesanal</span>
+              <h2>Aromas que cuentan su origen</h2>
+              <p class="d-none d-sm-block">Notas de panela, cacao y frutos rojos en cada taza.</p>
+              <a href="productos.html" class="btn btn-andino">Ver productos</a>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="img/carrusel-3.svg" class="d-block w-100" alt="Bodega con sacos de café listos para despacho">
+            <div class="carousel-caption">
+              <span class="antetitulo">Exportación</span>
+              <h2>Del cafetal a tu negocio</h2>
+              <p class="d-none d-sm-block">Despachamos a cafeterías, tiendas y distribuidores.</p>
+              <button type="button" class="btn btn-andino" data-bs-toggle="modal" data-bs-target="#modalContacto">Solicitar cotización</button>
+            </div>
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carruselInicio" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Anterior</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carruselInicio" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Siguiente</span>
+        </button>
+      </div>
+    </section>
+
+
+    <section class="franja-indicadores py-5" aria-label="Indicadores">
+      <div class="container">
+        <div class="row g-4 text-center">
+          <div class="col-6 col-md-3"><p class="cifra mb-1">35+</p><p class="mb-0">años de experiencia</p></div>
+          <div class="col-6 col-md-3"><p class="cifra mb-1">120</p><p class="mb-0">familias caficultoras</p></div>
+          <div class="col-6 col-md-3"><p class="cifra mb-1">86</p><p class="mb-0">puntos SCA promedio</p></div>
+          <div class="col-6 col-md-3"><p class="cifra mb-1">12</p><p class="mb-0">países de destino</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Servicios ===== -->
+    <section class="py-5" aria-labelledby="titulo-servicios">
+      <div class="container py-lg-4">
+        <div class="text-center mb-5">
+          <span class="antetitulo">Lo que hacemos</span>
+          <h2 id="titulo-servicios" class="titulo-seccion">Nuestros servicios</h2>
+        </div>
+        <div class="row g-4">
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card tarjeta-andino h-100 text-center p-4">
+              <div class="card-body">
+                <span class="icono-circulo mb-3"><i class="bi bi-flower1" aria-hidden="true"></i></span>
+                <h3 class="card-title h4">Cultivo responsable</h3>
+                <p class="card-text">Acompañamos a las familias productoras con asistencia técnica, sombrío y manejo sostenible del suelo.</p>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card tarjeta-andino h-100 text-center p-4">
+              <div class="card-body">
+                <span class="icono-circulo mb-3"><i class="bi bi-fire" aria-hidden="true"></i></span>
+                <h3 class="card-title h4">Tostión a la medida</h3>
+                <p class="card-text">Perfiles de tueste claro, medio u oscuro según el método de preparación y el gusto de tus clientes.</p>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 col-md-12 col-lg-4">
+            <article class="card tarjeta-andino h-100 text-center p-4">
+              <div class="card-body">
+                <span class="icono-circulo mb-3"><i class="bi bi-truck" aria-hidden="true"></i></span>
+                <h3 class="card-title h4">Distribución y exportación</h3>
+                <p class="card-text">Logística nacional e internacional con trazabilidad desde la finca hasta tu bodega.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Nosotros ===== -->
+    <section id="nosotros" class="py-5 bg-crema" aria-labelledby="titulo-nosotros">
+      <div class="container py-lg-4">
+        <div class="row g-4 g-lg-5 align-items-center">
+          <div class="col-12 col-lg-6">
+            <img src="img/nosotros.svg" class="img-fluid rounded-3 shadow" alt="Caficultor recolectando cerezas de café en la finca" width="800" height="600">
+          </div>
+          <div class="col-12 col-lg-6">
+            <span class="antetitulo">Nosotros</span>
+            <h2 id="titulo-nosotros" class="titulo-seccion mb-4">Una cooperativa nacida en la montaña</h2>
+            <p>Café Andino reúne a familias que llevan generaciones cultivando café en las laderas andinas. Seleccionamos cada cereza a mano, la procesamos en nuestras propias plantas y la llevamos a la taza con un compromiso: calidad constante y precio justo para quien lo produce.</p>
+            <ul class="list-unstyled my-4">
+              <li class="d-flex align-items-start gap-2 mb-2"><i class="bi bi-check-circle-fill texto-dorado" aria-hidden="true"></i>Comercio justo y pagos por encima del mercado.</li>
+              <li class="d-flex align-items-start gap-2 mb-2"><i class="bi bi-check-circle-fill texto-dorado" aria-hidden="true"></i>Trazabilidad lote por lote.</li>
+              <li class="d-flex align-items-start gap-2"><i class="bi bi-check-circle-fill texto-dorado" aria-hidden="true"></i>Prácticas que protegen el agua y los bosques.</li>
+            </ul>
+            <a href="procesos.html" class="btn btn-andino-borde oscuro">Ver cómo trabajamos</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Testimonios ===== -->
+    <section class="py-5 bg-cafe" aria-labelledby="titulo-testimonios">
+      <div class="container py-lg-4">
+        <div class="text-center mb-5">
+          <span class="antetitulo">Testimonios</span>
+          <h2 id="titulo-testimonios" class="titulo-seccion text-white">Lo que dicen nuestros clientes</h2>
+        </div>
+        <div class="row g-4">
+          <div class="col-12 col-md-6 col-lg-4">
+            <figure class="testimonio h-100 p-4 mb-0">
+              <div class="texto-dorado mb-2" aria-label="5 de 5 estrellas"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+              <blockquote class="mb-3">«Desde que trabajamos con Café Andino nuestros clientes notan la diferencia. El perfil es constante en cada pedido.»</blockquote>
+              <figcaption>Laura Gómez · Cafetería La Esquina</figcaption>
+            </figure>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <figure class="testimonio h-100 p-4 mb-0">
+              <div class="texto-dorado mb-2" aria-label="5 de 5 estrellas"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+              <blockquote class="mb-3">«La visita a la finca nos permitió conocer el proceso de principio a fin. Transparencia total.»</blockquote>
+              <figcaption>Andrés Ruiz · Tostadores del Sur</figcaption>
+            </figure>
+          </div>
+          <div class="col-12 col-md-12 col-lg-4">
+            <figure class="testimonio h-100 p-4 mb-0">
+              <div class="texto-dorado mb-2" aria-label="4 de 5 estrellas"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star"></i></div>
+              <blockquote class="mb-3">«Excelente café verde para exportación, con documentación y tiempos de entrega impecables.»</blockquote>
+              <figcaption>Mei Tanaka · Importadora Kissa</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Llamado a cotización ===== -->
+    <section class="llamado py-5" aria-labelledby="titulo-cotizar">
+      <div class="container py-lg-3">
+        <div class="row g-4 align-items-center">
+          <div class="col-12 col-lg-8 text-center text-lg-start">
+            <h2 id="titulo-cotizar" class="mb-2">¿Listo para llevar Café Andino a tu negocio?</h2>
+            <p class="mb-0">Cuéntanos qué necesitas y te enviamos una cotización en menos de 24 horas.</p>
+          </div>
+          <div class="col-12 col-lg-4 text-center text-lg-end">
+            <button type="button" class="btn btn-andino btn-lg" data-bs-toggle="modal" data-bs-target="#modalContacto">Solicitar cotización</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Pie de página ===== -->
+  <footer id="contacto" class="pie pt-5 pb-4">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-12 col-md-6 col-lg-4">
+          <p class="navbar-brand h4 text-white mb-3"><i class="bi bi-cup-hot-fill texto-dorado" aria-hidden="true"></i> Café Andino</p>
+          <p>Café de altura cultivado por familias andinas, procesado con cuidado y entregado con trazabilidad.</p>
+        </div>
+        <div class="col-6 col-md-6 col-lg-2">
+          <h2>Páginas</h2>
+          <ul class="list-unstyled">
+            <li class="mb-1"><a href="index.html">Inicio</a></li>
+            <li class="mb-1"><a href="procesos.html">Procesos</a></li>
+            <li class="mb-1"><a href="productos.html">Productos</a></li>
+            <li class="mb-1"><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-6 col-lg-3">
+          <h2>Contacto</h2>
+          <address class="mb-0">
+            <p class="mb-1"><i class="bi bi-geo-alt-fill me-1" aria-hidden="true"></i>Km 12 vía La Montaña, Andes</p>
+            <p class="mb-1"><i class="bi bi-telephone-fill me-1" aria-hidden="true"></i>+57 300 000 0000</p>
+            <p class="mb-1 text-break"><i class="bi bi-envelope-fill me-1" aria-hidden="true"></i><a href="mailto:ventas@cafeandino.example">ventas@cafeandino.example</a></p>
+          </address>
+        </div>
+        <div class="col-12 col-md-6 col-lg-3">
+          <h2>Horario</h2>
+          <p class="mb-2">Lunes a viernes, 8:00 a. m. – 5:00 p. m.<br>Sábados, 8:00 a. m. – 12:00 m.</p>
+          <div class="redes d-flex gap-3">
+            <a href="#contacto" aria-label="Instagram de Café Andino"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+            <a href="#contacto" aria-label="Facebook de Café Andino"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+            <a href="#contacto" aria-label="WhatsApp de Café Andino"><i class="bi bi-whatsapp" aria-hidden="true"></i></a>
+          </div>
+        </div>
+      </div>
+      <hr class="border-secondary">
+      <p class="small mb-0 text-center">© 2026 Café Andino. Proyecto académico.</p>
+    </div>
+  </footer>
+
+  <!-- ===== Modal de contacto  ===== -->
+  <div class="modal fade" id="modalContacto" tabindex="-1" aria-labelledby="tituloModalContacto" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title h5" id="tituloModalContacto">Solicita tu cotización</h2>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body">
+          <p>Escríbenos o llámanos y un asesor te responderá en menos de 24 horas hábiles.</p>
+          <ul class="list-unstyled mb-0">
+            <li class="mb-2"><i class="bi bi-telephone-fill texto-dorado me-2" aria-hidden="true"></i>+57 300 000 0000</li>
+            <li class="mb-2"><i class="bi bi-envelope-fill texto-dorado me-2" aria-hidden="true"></i><a href="mailto:ventas@cafeandino.example">ventas@cafeandino.example</a></li>
+            <li><i class="bi bi-whatsapp texto-dorado me-2" aria-hidden="true"></i>WhatsApp: +57 300 000 0000</li>
+          </ul>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-andino-borde oscuro" data-bs-dismiss="modal">Cerrar</button>
+          <a href="contacto.html?motivo=cotizacion#formulario" class="btn btn-andino">Ir al formulario</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Paquete JavaScript de Bootstrap 5.0 (menú colapsable, carrusel y modal) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
